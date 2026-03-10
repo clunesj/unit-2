@@ -17,8 +17,43 @@
     </head>
 
     <body>
+        <div id="title">Snow Water Equivalent and Watershed Outflow</div>
+
+        <div id = "container">
+            <div id="map"></div>
+            
+            <div id="panel">
+                <!-- <h2>Colorado River Basin Hydrology</h2> -->
+                <h3>Water Year</h3>
+                <div id="slider-container">
+                    <button class="step" id="reverse">◀</button>
+                    <input id="yearSlider" type="range" min="2005" max="2025" step="1" value="2015">
+                    <button class="step" id="forward">▶</button>
+                </div>
+
+                <div id="yearLabel">2015</div>
+
+                <div id="layerControls">
+                    <!-- <p>Show Layers</p> -->
+                    <label><input type="checkbox" id="snotel" name="snotel" checked> SNOTEL Stations</label><br>
+                    <label><input type="checkbox" id="watersheds" name="watersheds" checked> Watershed Boundaries</label>
+                </div>
+
+                <!-- legend! -->
+                 <button class = "collapsible">Legend</button>
+                 <div class ="content" id="legend"></div>
+
+                <!-- attribution! -->
+                <button class = "collapsible">Data Attribution</button>
+                <div class ="content" id ="metadata">
+                    <p>Data sources: USGS Water Services and NWCC SNOTEL.</p>
+                    <p>Hydrologic Unit 6 Boundaries from EPA, retrieved via ArcGIS endpoint.</p>
+                </div>
+            </div>
+
         <!--put your initial page content here-->
-        <div id="map"></div>
+            
+        </div>
         <!--you can also use this space for internal scripts;
         place these within <script> tags-->
         <script type="text/javascript" src="lib/leaflet/dist/leaflet.js"></script>

@@ -1,5 +1,10 @@
 /* required styles */
 
+/* adding fonts for niceness */
+body, #map, #panel, .leaflet-popup-content{
+	font-family: "Roboto", "Helvetica Neue", Arial, Helvetica, sans-serif;
+	}
+
 .leaflet-pane,
 .leaflet-tile,
 .leaflet-marker-icon,
@@ -60,7 +65,94 @@
 	padding: 0;
 	}
 
-#map { height: 800px; }
+#map { height: 800px; 
+	width: 80%;
+	display: inline-block;
+	}
+
+	#panel {
+		width: 16%;
+		padding: 20px;
+		display: inline-block;
+		vertical-align: top;
+		text-align: center;
+		/* line-height: 42px; */
+	}
+
+	#slider-container{
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	.yearSlider{
+		width: 60%;
+	}
+
+	.step{
+		width: 15%;
+		font-size: 20px;
+		cursor: pointer;
+		border: none;
+		background: #eee;
+		border-radius: 3px;
+	}
+
+#layerControls {
+	margin-top: 20px;
+	text-align: left;
+	font-size: 14px;
+}
+
+#layerControls label {
+	display: block;
+	margin-bottom: 5px 0;
+}
+
+.collapsible {
+    background-color: #eee;
+    color: #444;
+    cursor: pointer;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 14px;
+    margin-top: 10px;
+    border-radius: 3px;
+}
+
+.collapsible.active, .collapsible:hover {
+    background-color: #ddd;
+}
+
+.content {
+    padding: 0 10px;
+    display: none;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    font-size: 13px;
+}
+
+#title {
+	position: absolute;
+	top: 20px;
+	left: 40px;
+	z-index: 1000;
+	font-size: 24px;
+	font-weight: bold;
+	background: rgba(255, 255, 255, 0.8);
+	padding: 10px;
+	border-radius: 5px;
+	/* margin-bottom: 20px; */
+	}
+
+
+#container {
+	width: 100%;
+	text-align: center;
+	}
 
 .leaflet-container img.leaflet-tile {
 	/* See: https://bugs.chromium.org/p/chromium/issues/detail?id=600120 */
